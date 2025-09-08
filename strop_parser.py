@@ -4,12 +4,15 @@ from langchain_core.prompts import PromptTemplate
 
 load_dotenv()
 
+
 llm = HuggingFaceEndpoint(
-    repo_id="mistralai/Mistral-7B-Instruct-v0.2",
+    repo_id="google/gemma-2-2b-it",
     task="text-generation"
 )
 
 model = ChatHuggingFace(llm=llm)
+
+
 
 # 1st prompt -> detailed report
 template1 = PromptTemplate(

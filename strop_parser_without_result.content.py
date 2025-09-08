@@ -22,7 +22,7 @@ template2 = PromptTemplate(
 
 parser = StrOutputParser()
 
-chain = template1 | model | parser | template2 | model | parser
+chain = template1 | model | parser | template2 | model | parser  #parser just extracts the content from the result object
 
 result = chain.invoke({'topic':'black hole'})
 
