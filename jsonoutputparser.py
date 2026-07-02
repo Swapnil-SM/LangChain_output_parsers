@@ -22,7 +22,7 @@ template = PromptTemplate(
 )
 
 
-prompt=template.format(topic='black hole') #it will show the prompt with format instructions i.e. Give me 5 facts about black hole
+prompt=template.format(topic='black hole') #it will show the prompt with format instructions i.e. Give me 5 facts about black hole and return a json object
 print(prompt)
 chain = template | model | parser
 
